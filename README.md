@@ -26,7 +26,9 @@ This repository contains my hands-on Python notebooks completed throughout the s
 | Lab 09 | [Lab09_AhmetEfe_Karatas.ipynb](./Lab09_AhmetEfe_Karatas.ipynb) |
 | Lab 10 | [Lab10_AhmetEfe_Karatas.ipynb](./Lab10_AhmetEfe_Karatas.ipynb) |
 | Lab 11 | [Lab11_AhmetEfe_Karatas.ipynb](Lab11_AhmetEfe_Karatas.ipynb) |
+| Make-up | [LabMakeup_AhmetEfe_Karatas.ipynb](LabMakeup_AhmetEfe_Karatas.ipynb) |
 ## How to Run
+
 
 Each notebook is self-contained and can be opened directly in Google Colab or run locally with Jupyter:
 
